@@ -1,11 +1,11 @@
 {
   "schema": 1,
   "android": {
-    "version": "1.0.0",
-    "versionCode": 3,
+    "version": "1.0.1",
+    "versionCode": 4,
     "manifest": "https://soft-defoliation.github.io/personal-agent-preview/android-stable-update.json",
-    "download": "https://soft-defoliation.github.io/personal-agent-preview/personal-agent-android-1.0.0-preview.apk",
-    "sha256": "775633e5aa6c85a5e5386ea8c6f43b97164fc26352abb1de1fb5e9531a40a600"
+    "download": "https://soft-defoliation.github.io/personal-agent-preview/personal-agent-android-1.0.1.apk",
+    "sha256": "c7d84ae4d431b997208954974f13c342f363ff751ad781d372fedcb2346af0cb"
   },
   "web": {
     "version": "e60c0f135c0b99fe1c3d1436",
