@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "versionCode": 4,
-  "versionName": "1.0.1",
-  "apk": "personal-agent-android-1.0.1.apk",
-  "sha256": "c7d84ae4d431b997208954974f13c342f363ff751ad781d372fedcb2346af0cb",
-  "bytes": 41316
+  "versionCode": 5,
+  "versionName": "1.0.2",
+  "apk": "personal-agent-android-1.0.2.apk",
+  "bytes": 295460,
+  "sha256": "c776b9a7262efeda67df21e5d1ab576d6995cfe070f176d27a1c21c663f90383"
 }
