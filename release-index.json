@@ -8,7 +8,7 @@
     "sha256": "81cf0e26ab3c9893b03c169878746cbd13ea64efa4b1410a3c51a207375017bc"
   },
   "web": {
-    "version": "631b3113354ac46badbe7439",
+    "version": "7e9d968fa447594ec05a4647",
     "url": "https://agent.xingcage.xyz/",
     "manifest": "https://agent.xingcage.xyz/app-version.json"
   }
